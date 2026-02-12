@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>50 Day Elite Execution</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🔥 50 Day Elite Execution</h1>
+
+<div class="top-bar">
+  <div id="dateInfo"></div>
+  <div id="todayInfo"></div>
+</div>
+
+<div class="dashboard">
+  <div class="card">
+    <div>🔥 Streak</div>
+    <div class="big" id="streak">0</div>
+  </div>
+
+  <div class="card">
+    <div>📊 Average Score</div>
+    <div class="big" id="avgScore">0%</div>
+  </div>
+
+  <div class="card">
+    <div>📅 Weekly Analytics</div>
+    <canvas id="weeklyChart" width="250" height="150"></canvas>
+  </div>
+
+  <div class="card">
+    <button onclick="exportCSV()">⬇ Export 50-Day Report</button>
+  </div>
+</div>
+
+<div id="calendar" class="calendar"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
